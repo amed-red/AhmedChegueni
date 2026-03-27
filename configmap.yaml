@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: ahmed-cm
+  namespace: validation
+data:
+  OWNER_NAME: ahmed
